@@ -74,6 +74,12 @@ activities = {
         "schedule": "Fridays, 4:00 PM - 5:30 PM",
         "max_participants": 12,
         "participants": ["charlotte@mergington.edu", "henry@mergington.edu"]
+    },
+    "GitHub Skills": {
+        "description": "Hands-on coding and collaboration lessons powered by GitHub",
+        "schedule": "Fridays, 2:00 PM - 3:00 PM",
+        "max_participants": 25,
+        "participants": []
     }
 }
 
